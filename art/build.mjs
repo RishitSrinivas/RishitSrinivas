@@ -3,6 +3,7 @@
  * Characters, filler and the laurel come from sprite-kit.js, a copy of the kit behind
  * rishitsrinivas.com. Text is set as outlines from glyphs.json (Figtree 800, Host Grotesk 500
  * and 600), because GitHub shows these files as images and images can't load web fonts.
+ * logos.json holds the technology logos (mostly Simple Icons), as [box size, shapes].
  */
 import "./sprite-kit.js";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -12,6 +13,7 @@ import { fileURLToPath } from "node:url";
 const here = dirname(fileURLToPath(import.meta.url));
 const out = process.argv[2] ?? join(here, "..", "assets");
 const fonts = JSON.parse(readFileSync(join(here, "glyphs.json"), "utf8"));
+const logos = JSON.parse(readFileSync(join(here, "logos.json"), "utf8"));
 const { limb, body, face, library } = globalThis.SpriteKit;
 
 const themes = {
@@ -42,6 +44,35 @@ const small = [
   { file: "sweet-smash", name: "Sweet Smash", who: "candy", big: ["lollipop", 48, 172, 42], bits: [["dot", 32, 38, 9], ["ring", 240, 192, 11], ["plus", 246, 38, 12]] },
 ];
 
+/* What goes around the planet: name, whose colors, and its logo if that has another name. */
+const skills = {
+  languages: [["TypeScript", "pill"], ["Python", "glasses"], ["Java", "crocus"], ["Swift", "puzzle"], ["C++", "candy"], ["SQL", "drop"], ["JavaScript", "glasses"], ["C#", "pear"]],
+  ai: [["Claude", "crocus"], ["OpenAI", "drop"], ["Gemini", "pill"], ["Grok", "planet"], ["NVIDIA", "mic"], ["OpenRouter", "pear"], ["Qwen", "candy"], ["MCP", "puzzle"], ["ElevenLabs", "glasses"], ["Perplexity", "paw"]],
+  rest: [["React", "pill"], ["PostgreSQL", "candy"], ["FastAPI", "drop"], ["AWS", "crocus"], ["Next.js", "planet"], ["Docker", "pill"], ["Node.js", "mic"], ["Git", "puzzle"], ["React Native", "paw", "React"], ["Supabase", "drop"], ["Unity", "palette"], ["Tailwind CSS", "paw"], ["Vite", "pear"], ["Android", "mic"], ["Three.js", "crocus"], ["Vitest", "palette"], ["Drizzle", "glasses"]],
+};
+/* A phone has room for two rings. */
+const phoneSkills = {
+  ai: ["Claude", "OpenAI", "Gemini", "Grok", "NVIDIA", "Qwen", "MCP"],
+  rest: ["TypeScript", "React", "Python", "Next.js", "Java", "PostgreSQL", "Swift", "Supabase", "C++", "FastAPI", "SQL", "Docker", "React Native", "AWS"],
+};
+/* The projects that use each one, checked against the site and each project's own code. */
+const used = [
+  ["React", "React", ["pear", "drop", "puzzle", "pill", "mic", "paw", "crocus", "planet"]],
+  ["TypeScript", "TypeScript", ["pear", "puzzle", "pill", "mic", "paw", "crocus", "planet"]],
+  ["AI models", "AI models", ["pear", "glasses", "drop", "pill", "mic", "crocus"]],
+  ["PostgreSQL", "PostgreSQL", ["pear", "drop", "puzzle", "pill", "crocus"]],
+  ["Next.js", "Next.js", ["drop", "puzzle", "pill", "paw"]],
+  ["Supabase", "Supabase", ["drop", "puzzle", "mic", "paw"]],
+  ["Tailwind CSS", "Tailwind CSS", ["pear", "puzzle", "crocus", "planet"]],
+  ["Python, FastAPI", "Python", ["glasses", "drop"]],
+  ["React Native", "React", ["drop", "paw"]],
+  ["Three.js", "Three.js", ["paw", "candy"]],
+  ["AWS, Docker", "Docker", ["pear"]],
+  ["Swift", "Swift", ["drop"]],
+  ["Java", "Java", ["candy"]],
+  ["C#, Unity", "Unity", ["palette"]],
+];
+
 /* ---- Helpers ---- */
 
 const n = (value) => String(Math.round(value * 100) / 100);
@@ -51,7 +82,11 @@ const at = (x, y, inside) => `<g transform="translate(${n(x)} ${n(y)})">${inside
 
 /** The drawn edges of a character in its 400 box: left, top, right, bottom. */
 const edges = {
-  cast: { initial: [3, 57, 376, 342] },
+  cast: {
+    initial: [3, 57, 376, 342], puzzle: [62, 49, 352, 370], glasses: [10, 104, 383, 361], drop: [50, 29, 387, 384],
+    pear: [46, 32, 406, 385], pill: [84, 40, 318, 365], mic: [90, 29, 378, 386], paw: [48, 55, 366, 365],
+    crocus: [42, 34, 354, 371], planet: [30, 81, 372, 358], palette: [36, 59, 409, 386], candy: [19, 87, 381, 359],
+  },
   poses: {
     puzzle: [34, 52, 376, 376], glasses: [-2, 82, 401, 384], drop: [16, 40, 417, 398],
     pear: [22, 32, 406, 386], pill: [42, 40, 358, 382], mic: [52, 31, 400, 394],
@@ -289,6 +324,71 @@ function littleWorld({ file, name, who, big: [item, ...spot], bits }, index) {
   ].join("")));
 }
 
+/* ---- What I work with ---- */
+
+const logo = (name, cx, cy, size, fill) => {
+  const [box, art] = logos[name];
+  return `<g color="${fill}" fill="currentColor" transform="translate(${n(cx - size / 2)} ${n(cy - size / 2)}) scale(${n(size / box * 1000) / 1000})">${art}</g>`;
+};
+
+const orbitMotion = `
+.turn{animation:turn var(--time) linear infinite}.back{animation:turn var(--time) linear infinite reverse}
+@keyframes turn{to{transform:rotate(360deg)}}
+`;
+
+/** The planet with every skill going around it. Neighboring rings turn opposite ways, and these
+    sizes keep every name clear of the others all the way around. */
+function orbit(phone) {
+  const [, night] = library.paint.planet;
+  const every = Object.values(skills).flat();
+  const pick = (names) => names.map((name) => every.find(([skill]) => skill === name));
+  const { width, height, cy, coin, size, tall, rings } = phone
+    ? { width: 440, height: 660, cy: 320, coin: 20, size: 14, tall: 88, rings: [[98, 158, 100, pick(phoneSkills.ai)], [170, 272, 170, pick(phoneSkills.rest)]] }
+    : { width: 880, height: 680, cy: 330, coin: 22, size: 15.5, tall: 96, rings: [[190, 120, 90, skills.languages], [285, 198, 130, skills.ai], [381, 276, 180, skills.rest]] };
+  const cx = width / 2;
+  const dust = [["ring", 30, 32, 12], ["plus", width - 34, 38, 14], ["dot", 32, height - 36, 9], ["dot", width - 34, height - 90, 9], ["ring", width - 32, height - 34, 11]];
+  let art = ground(width, height, night, phone ? 22 : 20) + dust.map(([bit, x, y, wide]) => piece([bit, x, y, wide, "", "#fff"])).join("");
+  for (const [rx, ry] of rings)
+    art += `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2.5"/>`;
+  art += centered("planet", { cx, cy, tall, posed: false });
+  rings.forEach(([rx, ry, time, list], ring) => {
+    const flat = ry / rx;
+    const [there, back] = ring % 2 ? ["back", "turn"] : ["turn", "back"];
+    list.forEach(([name, who, mark = name], index) => {
+      const [fill, on] = library.paint[who];
+      const start = n((360 / list.length) * index + ring * 24);
+      /* Turn inside a squashed circle, then undo the turn and the squash so the coin stays upright. */
+      art += `<g transform="translate(${cx} ${cy}) scale(1 ${n(flat * 1000) / 1000}) rotate(${start})" style="--time:${time}s"><g class="${there}"><g transform="translate(${rx} 0)"><g class="${back}"><g transform="rotate(${-start}) scale(1 ${n(1000 / flat) / 1000})">`
+        + `<circle r="${coin}" fill="${fill}"/>${logo(mark, 0, 0, coin * 1.16, on)}${words(name, { x: 0, y: coin + size * 1.05, size, fill: "#fff", font: "text" })}`
+        + `</g></g></g></g></g>`;
+    });
+  });
+  const label = `What I work with: ${rings.flatMap(([, , , list]) => list.map(([name]) => name)).join(", ")}.`;
+  save(`skills${phone ? "-phone" : ""}`, [width, height], label, art, { theme: "dark", style: motion + orbitMotion });
+}
+
+/** One row for each skill, with the characters of the projects that use it. */
+function usedIn(theme, phone) {
+  const { ink } = themes[theme];
+  const line = theme === "dark" ? "rgb(255 255 255 / 13%)" : "rgb(17 17 17 / 11%)";
+  const [width, tall, columns] = phone ? [440, 54, 1] : [880, 58, 2];
+  const rows = Math.ceil(used.length / columns);
+  const cast = [...new Set(used.flatMap(([, , who]) => who))];
+  let art = `<defs>${cast.map((who, index) => `<g id="${who}">${centered(who, { cx: 0, cy: 0, tall: 34, wide: 32, posed: false, index })}</g>`).join("")}</defs>`;
+  used.forEach(([name, mark, who], index) => {
+    const [column, row] = [Math.floor(index / rows), index % rows];
+    const x = column * 452;
+    const y = 2 + (row + 0.5) * tall;
+    if (row) art += `<path d="M${x} ${y - tall / 2}h${phone ? 440 : 428}" stroke="${line}" stroke-width="1.5"/>`;
+    art += logo(mark, x + 17, y, 24, ink) + words(name, { x: x + 42, y: y + 6, size: 17.5, fill: ink, font: "text", anchor: 0 });
+    const [from, step] = phone ? [198, 30] : [column ? 204 : 176, 33];
+    who.forEach((one, place) => { art += `<use href="#${one}" x="${x + from + place * step}" y="${y}"/>`; });
+  });
+  const names = Object.fromEntries([...worlds, ...small].map(({ who, name }) => [who, name]));
+  const label = used.map(([name, , who]) => `${name}: ${who.map((one) => names[one]).join(", ")}`).join(". ") + ".";
+  save(`used-${theme}${phone ? "-phone" : ""}`, [width, rows * tall + 4], label, art, { theme });
+}
+
 /* ---- About ---- */
 
 function about() {
@@ -381,3 +481,9 @@ for (const theme of ["light", "dark"]) {
 worlds.forEach(world);
 small.forEach(littleWorld);
 about();
+orbit(false);
+orbit(true);
+for (const theme of ["light", "dark"]) {
+  usedIn(theme, false);
+  usedIn(theme, true);
+}

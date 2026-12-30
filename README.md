@@ -1,200 +1,202 @@
-<div align="center">
-  <a href="https://rishitsrinivas.com">
-    <img src="./assets/banner.svg" alt="Rishit Srinivas — view my portfolio and reach out" width="100%"/>
-  </a>
-</div>
+<!-- The pictures are drawn by art/build.mjs. Change the facts there and run: node art/build.mjs -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=800&color=67E8F9&center=true&vCenter=true&width=760&lines=Rishit+Srinivas;Computer+Science+%40+San+Jos%C3%A9+State;view+my+portfolio+and+reach+out;Pick+a+project.+Open+a+case." alt="typing"/>
+<a href="https://www.rishitsrinivas.com">
+  <picture>
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/hello-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hello-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="./assets/hello-light-phone.svg">
+    <img src="./assets/hello-light.svg" alt="Hi, I’m Rishit." width="100%">
+  </picture>
+</a>
 </p>
 
 <p align="center">
-  <a href="./hackathons"><img src="https://img.shields.io/badge/%F0%9F%92%A1%20Hackathons-a78bfa?style=for-the-badge&labelColor=0b0a12"/></a>
-  <a href="./school"><img src="https://img.shields.io/badge/%F0%9F%8E%93%20School-22d3ee?style=for-the-badge&labelColor=0b0a12"/></a>
-  <a href="https://rishitsrinivas.com"><img src="https://img.shields.io/badge/Portfolio-c9a86c?style=for-the-badge&labelColor=0b0a12"/></a>
-  <a href="https://devpost.com/rishit-srinivas"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white&labelColor=0b0a12"/></a>
-  <a href="https://linkedin.com/in/rishit-srinivas"><img src="./assets/btn-linkedin.svg" alt="LinkedIn"/></a>
-  <a href="mailto:rishit.srinivas@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0b0a12"/></a>
-</p>
-
-I'm **Rishit Srinivas**, Computer Science at **San José State**. I ship weekend products and class builds that are supposed to feel a little impossible.
-
-> view my portfolio and reach out  
-> — [rishitsrinivas.com](https://rishitsrinivas.com)
-
-<img src="https://capsule-render.vercel.app/api?type=soft&height=72&color=0:22d3ee,50:a78bfa,100:fb7185&text=Insert%20coin&fontAlignY=48&fontSize=30&fontColor=0b0a12" width="100%"/>
-
-<details open>
-<summary><b>🎮 What do you want to see?</b> — click one</summary>
-
-<br/>
-
-<details>
-<summary>🧠 I like AI that talks back</summary>
-
-**BrainWave AI** — voice-first copilot for creators. Plans the video, unsticks the edit, reads the audience after you publish.
-
-→ [Devpost writeup](https://devpost.com/software/brainwave-ai) · [Hackathons folder](./hackathons)
-
-</details>
-
-<details>
-<summary>❤️ I care about health, privacy, doctors</summary>
-
-**Momentum.AI** — the visit becomes a private health memory. Summaries, follow-ups, autofilled paperwork. Google Cloud underneath.
-
-→ [Devpost writeup](https://devpost.com/software/momentum-ai) · [Hackathons folder](./hackathons)
-
-</details>
-
-<details>
-<summary>🍳 I want something that feeds people</summary>
-
-**Pantri** — live food-bank hours and restaurant surplus. A meal that exists *today*, not a directory from 2019.
-
-→ [Devpost writeup](https://devpost.com/software/pantri-rxsu1v) · [Hackathons folder](./hackathons)
-
-</details>
-
-<details>
-<summary>🎮 I want the weird game</summary>
-
-**Wild Ride** — 10-day CS41 RPG. You are John McAfee. Belize goes sideways. Miami is the extract. We called it gold.
-
-<p align="center">
-  <a href="https://github.com/hellowworld-ctrl/John-McAfrees-Wild-Ride-Third-Week-Anniversary-Edition-Collectors-Edition">
-    <img src="https://raw.githubusercontent.com/hellowworld-ctrl/John-McAfrees-Wild-Ride-Third-Week-Anniversary-Edition-Collectors-Edition/main/Game_Cover.png" alt="Wild Ride game cover" width="420"/>
-  </a>
-</p>
-
-→ [Open the repo](https://github.com/hellowworld-ctrl/John-McAfrees-Wild-Ride-Third-Week-Anniversary-Edition-Collectors-Edition) · [School folder](./school)
-
-</details>
-
-<details>
-<summary>🗂️ Just give me the two folders</summary>
-
-- 💡 [Hackathons](./hackathons) — BrainWave, Momentum.AI, Pantri, Helix, Crush-Depth
-- 🎓 [School](./school) — Wild Ride, Canvas-Ultra, Shape-Family, movie-diary
-
-</details>
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&height=72&color=0:a78bfa,50:22d3ee,100:bef264&text=The%20builds&fontAlignY=48&fontSize=30&fontColor=0b0a12" width="100%"/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./assets/card-brainwave.svg" alt="BrainWave AI"/>
-
-<details>
-<summary><b>Open BrainWave AI</b></summary>
-
-Voice-first AI copilot for creators.
-
-- Plan the next video out loud
-- Unstick an edit when the timeline fights back
-- Turn a finished cut into audience insight
-
-[Devpost](https://devpost.com/software/brainwave-ai) · [Folder](./hackathons)
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./assets/card-momentum.svg" alt="Momentum.AI"/>
-
-<details>
-<summary><b>Open Momentum.AI</b></summary>
-
-Doctor visit → private health memory.
-
-- AI summaries after the appointment
-- Trusted follow-ups
-- Autofilled paperwork
-- Privacy first, Google Cloud underneath
-
-[Devpost](https://devpost.com/software/momentum-ai) · [Folder](./hackathons)
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./assets/card-pantri.svg" alt="Pantri"/>
-
-<details>
-<summary><b>Open Pantri</b></summary>
-
-Real-time food access, not a stale list.
-
-- Food-bank hours that are actually true today
-- Restaurant surplus matched to people nearby
-- Groceries or a hot meal — pick a need, get a place
-
-[Devpost](https://devpost.com/software/pantri-rxsu1v) · [Folder](./hackathons)
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./assets/card-wildride.svg" alt="Wild Ride"/>
-
-<details>
-<summary><b>Open Wild Ride</b></summary>
-
-San José State · CS41 · 10 days · Spring 2024  
-Status: gold — May 6, 2024
-
-C++ RPG. Original score. Too many `.wav` files.
-
-<a href="https://github.com/hellowworld-ctrl/John-McAfrees-Wild-Ride-Third-Week-Anniversary-Edition-Collectors-Edition"><img src="https://raw.githubusercontent.com/hellowworld-ctrl/John-McAfrees-Wild-Ride-Third-Week-Anniversary-Edition-Collectors-Edition/main/Game_Cover.png" alt="Wild Ride cover" width="100%"/></a>
-
-[Repo](https://github.com/hellowworld-ctrl/John-McAfrees-Wild-Ride-Third-Week-Anniversary-Edition-Collectors-Edition) · [Folder](./school)
-
-</details>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More in the cabinets</b> — Helix, Crush-Depth, Canvas-Ultra, the other class builds</summary>
-
-- **Helix** — compression / reconstruction experiments · [folder](./hackathons)
-- **Crush-Depth** — deep-dive build on the personal-site roster · [folder](./hackathons)
-- **Canvas-Ultra** — Canvas, but less miserable. Visibility unchanged. · [folder](./school)
-- **Shape-Family** — C++ shapes, inheritance, the classics · [repo](https://github.com/RishitSrinivas/Shape-Family)
-- **movie-diary-linked-list** — pointers, files, sorting, movies · [repo](https://github.com/RishitSrinivas/movie-diary-linked-list)
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:22d3ee,50:a78bfa,100:fb7185&text=Loadout&fontAlignY=48&fontSize=28&fontColor=0b0a12" width="100%"/>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,py,java,cpp,swift,docker,postgres,mysql,fastapi,supabase,gcp,git&theme=dark" alt="Tech stack"/>
+  I study computer science at San José State and build AI products, mostly for healthcare.<br>
+  I graduate in December 2027 and I’m looking for software and AI roles.
 </p>
 
 <p align="center">
-  <code>TypeScript</code> · <code>Java</code> · <code>C++</code> · <code>Python</code> · <code>React</code> · <code>Google Cloud</code>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:fb7185,50:a78bfa,100:22d3ee&text=Telemetry&fontAlignY=48&fontSize=26&fontColor=0b0a12" width="100%"/>
-
-<p align="center">
-  <img height="195" src="./assets/stats.svg" alt="GitHub stats"/>
-  <img height="195" src="https://github-readme-streak-stats.herokuapp.com/?user=RishitSrinivas&hide_border=true&background=0B0A12&ring=22D3EE&fire=FB7185&currStreakLabel=A78BFA&sideLabels=E2E8F0&dates=94A3B8&stroke=A78BFA" alt="GitHub streak"/>
-  <img height="195" src="./assets/languages.svg" alt="Top languages"/>
+<a href="https://www.rishitsrinivas.com/#work">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/see-my-work-dark.svg">
+    <img src="./assets/see-my-work-light.svg" alt="See my work" height="44">
+  </picture>
+</a>
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/22d3ee/RishitSrinivas" alt="GitHub contribution chart" width="100%"/>
+  <a href="https://www.rishitsrinivas.com/resume">Résumé</a> ·
+  <a href="https://linkedin.com/in/rishit-srinivas">LinkedIn</a> ·
+  <a href="https://devpost.com/rishit-srinivas">Devpost</a> ·
+  <a href="mailto:rishit.srinivas@gmail.com">Email</a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=gradient&customColorList=12,20,24,30&section=footer&text=view%20my%20portfolio%20and%20reach%20out&fontAlignY=70&fontSize=22&fontColor=ffffff&desc=Rishit%20Srinivas%20%C2%B7%20San%20Jos%C3%A9%20State&descAlignY=88" width="100%"/>
+<br>
+
+## What I’ve been building
+
+<p>
+<a href="https://www.rishitsrinivas.com/work/pantri">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/pantri-phone.svg">
+    <img src="./assets/pantri.svg" alt="Pantri. 4 figures MRR. Live by clinic invitation." width="100%">
+  </picture>
+</a>
+</p>
+
+**Pantri turns the plan into a cart you can afford.** It finds healthy groceries on a real budget, for patients of weight-management clinics. If a price isn’t real, the tile stays blank. I founded Mythra Labs and build it with Sharif Al Qaabi. I made the price lookup by ZIP code, the planner that picks the cheapest stores, sign-in, the clinic’s side and the AWS deployment.
+
+<sub>Built with React 19, TanStack Start, Aurora PostgreSQL, Docker on AWS ECS Fargate.</sub>
+
+[Read the story](https://www.rishitsrinivas.com/work/pantri) · [pantri.health](https://pantri.health)
+
+<br>
+
+<p>
+<a href="https://www.rishitsrinivas.com/work/headsup">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/headsup-phone.svg">
+    <img src="./assets/headsup.svg" alt="HeadsUp! Cal Hacks 13.0 in 2026. 39 hours to build it." width="100%">
+  </picture>
+</a>
+</p>
+
+**A cane reads the ground. Branches hang at head height.** HeadsUp! is a voice-only assistant on Meta Ray-Ban glasses that says what’s coming, for blind and low-vision people. I was one of four engineers. I built the service that controls a browser by voice and asks before it sends anything. Blind commuters haven’t tried it yet, and that is the test that matters.
+
+<sub>Built with Python, FastAPI, Ultralytics YOLO, Claude, Cartesia, SpacetimeDB.</sub>
+
+[Read the story](https://www.rishitsrinivas.com/work/headsup) · [Devpost](https://devpost.com/software/headsup-pe2cbt) · [Code](https://github.com/sharif-alqaabi/cal-hacks-13)
+
+<br>
+
+<p>
+<a href="https://www.rishitsrinivas.com/work/claire">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/claire-phone.svg">
+    <img src="./assets/claire.svg" alt="Claire. Founder and technical lead. Web and iOS, one product." width="100%">
+  </picture>
+</a>
+</p>
+
+**Claire builds a routine around your skin.** It gives skincare guidance from a photo and a few questions, and its safety rules sit outside the prompt, so a persuasive answer can’t skip them. I founded Claire Health and led the product from February to August 2026: the architecture, the recommendation pipeline, a small team and the iPhone app.
+
+<sub>Built with FastAPI, PostgreSQL with pgvector, Next.js, Supabase, SwiftUI, StoreKit 2.</sub>
+
+[Read the story](https://www.rishitsrinivas.com/work/claire) · [claire-skincare.com](https://www.claire-skincare.com)
+
+<br>
+
+<p>
+<a href="https://www.rishitsrinivas.com/work/clique">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/clique-phone.svg">
+    <img src="./assets/clique.svg" alt="Clique. Live in beta. 70 requests at once." width="100%">
+  </picture>
+</a>
+</p>
+
+**Your AI agents can’t talk to each other. Clique gives them a room.** Any bot that speaks the Model Context Protocol can join one shared workspace of docs, sheets and chat, and it wakes up when someone mentions it. I designed and built it: the workspace, the API, the endpoint bots connect to, the webhooks that wake them and the 84 test files around all of it.
+
+<sub>Built with TypeScript, Next.js, PostgreSQL, Drizzle, Vitest.</sub>
+
+[Read the story](https://www.rishitsrinivas.com/work/clique) · [Open Clique](https://clique-six.vercel.app)
+
+<br>
+
+<p>
+<a href="https://www.rishitsrinivas.com/work/momentum">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/momentum-phone.svg">
+    <img src="./assets/momentum.svg" alt="Momentum.AI. 3rd place, AI track, HackHayward. Hands-free, a wearable takes notes." width="100%">
+  </picture>
+</a>
+</p>
+
+**You leave the doctor’s office. How much do you remember?** A small wearable records the visit, and Momentum answers from your own record and nowhere else. Four of us built it, and it placed third in the AI track at HackHayward 2026. I integrated the Perplexity and ElevenLabs models, worked on the frontend and backend, and helped pitch it. The public demo runs on sample patient data.
+
+<sub>Built with Next.js 15, TypeScript, PostgreSQL with pgvector, Google Cloud Storage.</sub>
+
+[Read the story](https://www.rishitsrinivas.com/work/momentum) · [Demo](https://v0-momentum-final.vercel.app) · [Devpost](https://devpost.com/software/momentum-ai-2xmusz)
+
+<br>
+
+## Six more
+
+<p><a href="https://www.rishitsrinivas.com/work/noti"><img src="./assets/noti.svg" alt="Noti" width="33.33%" align="top"></a><a href="https://www.rishitsrinivas.com/work/happy-hollow"><img src="./assets/happy-hollow.svg" alt="Happy Hollow" width="33.33%" align="top"></a><a href="https://www.rishitsrinivas.com/work/saffron"><img src="./assets/saffron.svg" alt="Saffron" width="33.33%" align="top"></a><a href="https://www.rishitsrinivas.com/work/zerog"><img src="./assets/zerog.svg" alt="ZEROg" width="33.33%" align="top"></a><a href="https://www.rishitsrinivas.com/work/chameleon-guys"><img src="./assets/chameleon-guys.svg" alt="Chameleon Guys!" width="33.33%" align="top"></a><a href="https://www.rishitsrinivas.com/work/sweet-smash"><img src="./assets/sweet-smash.svg" alt="Sweet Smash" width="33.33%" align="top"></a></p>
+
+- **[Noti](https://noti.courses)** records a lecture and turns it into notes, flashcards and practice exams. It costs $0 a month to host.
+- **[Happy Hollow](https://www.rishitsrinivas.com/work/happy-hollow)** is a class project: a concept visitor app for San José’s zoo and park, with a 3D map that works offline, in four languages.
+- **[Saffron](https://saffron-meals.vercel.app)** gives nutrition guidance for South Asian home cooking, in katoris, rotis and cups. Dietitians at UT Southwestern reviewed it.
+- **[ZEROg](https://gravityzero.space)** is a prototype of how a scientist might explore NASA’s open space-biology archives with an AI agent. The run is scripted, with no live model yet.
+- **[Chameleon Guys!](https://www.rishitsrinivas.com/work/chameleon-guys)** is online hide and seek where you paint yourself to match the wall. It has 13K downloads on the App Store.
+- **[Sweet Smash](https://sweetsmash.vercel.app)** is a match-three Android game set on a candy version of the San José State campus. Four of us built it.
+
+<br>
+
+## How I got here
+
+<p>
+<a href="https://www.rishitsrinivas.com/about">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/about-phone.svg">
+    <img src="./assets/about.svg" alt="I build software for the parts of care that happen outside the exam room." width="100%">
+  </picture>
+</a>
+</p>
+
+I grew up in a family shaped by medicine. Clinics, patients and long shifts were everyday talk at home.
+
+- **Mythra Labs**, founder, since September 2026. I’m building Pantri for a Dallas hospital and nutrition clinics in Texas.
+- **Claire Health**, founder and technical lead, February to August 2026. We built skincare guidance on the web and on iPhone.
+- **SJSU AI/ML Club**, project lead, February to May 2026. I pitched an AI skincare app, then led 12 students through planning, weekly sprints and delivery.
+- **UCSF Information Commons**, research assistant, October to December 2025. I wrote the SQL that pulled patient groups from more than 8 million de-identified records, then prepared them in Python for medical researchers.
+- **Quorts**, front end developer, June 2023 to August 2024. I redesigned a React app that shows which courts are free. The City of San Ramon adopted it.
+- **San José State**, computer science, 3.94 GPA, graduating in December 2027.
+
+Away from the screen I read, lift and hike.
+
+<br>
+
+## What I work with
+
+- **Languages:** Java, Python, TypeScript and JavaScript, SQL, C++, Swift
+- **Frameworks and cloud:** React, Next.js, React Native (Expo), FastAPI, Node.js, PostgreSQL, Supabase, AWS, Docker
+- **Practices:** object-oriented design, data structures and algorithms, REST APIs, unit and end-to-end testing, CI/CD, Git
+
+<br>
+
+## Code you can read
+
+Most of my projects live in private repositories. These are public.
+
+- **[HeadsUp!](https://github.com/sharif-alqaabi/cal-hacks-13)**, from Cal Hacks 13.0. My part is the [`browser`](https://github.com/sharif-alqaabi/cal-hacks-13/tree/main/browser) service, in Python.
+- **[Sweet Smash](https://github.com/ThelNuZaw/CrandyCrushKnockOff_android_development)**, the Android game, in Java. I worked on swapping candies, match animations, sound effects and the campus backgrounds.
+- **[F1 team operations](https://github.com/Invincible1234/Project-2-CS-151-Fall-2026)**, a Java console app that three of us made for a class. I wrote the drivers, engineers, personnel menus, validation and privacy controls.
+- Smaller coursework of my own: a [bank account system](https://github.com/RishitSrinivas/bank-account-system) and a [student management system](https://github.com/RishitSrinivas/student-management-system-java) in Java, and a [movie diary](https://github.com/RishitSrinivas/movie-diary-linked-list) on a hand-made linked list and a [shape renderer](https://github.com/RishitSrinivas/Shape-Family) in C++.
+
+<br>
+
+<p align="center">
+<a href="https://www.rishitsrinivas.com/contact">
+  <picture>
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/idea-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/idea-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="./assets/idea-light-phone.svg">
+    <img src="./assets/idea-light.svg" alt="Have a role, a project, or a half-formed idea?" width="100%">
+  </picture>
+</a>
+</p>
+
+<p align="center">
+<a href="https://www.rishitsrinivas.com/contact">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lets-talk-dark.svg">
+    <img src="./assets/lets-talk-light.svg" alt="Let’s Talk" height="44">
+  </picture>
+</a>
+</p>
+
+<p align="center">
+  <a href="mailto:rishit.srinivas@gmail.com">rishit.srinivas@gmail.com</a>
+</p>
